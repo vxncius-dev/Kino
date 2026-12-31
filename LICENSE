@@ -1,0 +1,39 @@
+LICENÇA DE USO — KINO
+Copyright (c) 2026 Vinícius Oliveira (@vxncius). Todos os direitos reservados.
+
+1. PROPRIEDADE INTELECTUAL
+O aplicativo Kino, incluindo seus pacotes de instalação oficiais (APKs), interface,
+identidade visual, nome, logotipos, documentação e demais ativos próprios, pertence a
+Vinícius Oliveira (@vxncius) e é protegido pelas leis de direitos autorais aplicaveis.
+
+2. USO PERMITIDO
+É concedida ao usuário uma licença pessoal, gratuita, não exclusiva e intransferível para:
+- Baixar e instalar os pacotes oficiais do Kino disponibilizados pelo desenvolvedor em
+  https://github.com/vxncius-dev/Kino/releases e https://vxncius.com/kino.
+- Utilizar o aplicativo para fins pessoais em dispositivos Android compatíveis.
+- Compartilhar os links oficiais do projeto para que terceiros baixem a versão original.
+
+3. RESTRIÇÕES
+Salvo autorização prévia e expressa por escrito do titular, não é permitido:
+- Redistribuir, revender, sublicenciar ou hospedar pacotes modificados do Kino em sites,
+  canais ou lojas de terceiros.
+- Utilizar o nome, ícone ou identidade visual do Kino para identificar aplicativos
+  derivados ou não oficiais.
+- Remover avisos de direitos autorais, atribuições de licenças de terceiros ou marcas
+  de propriedade intelectual.
+
+4. COMPONENTES DE CÓDIGO ABERTO DE TERCEIROS
+O Kino utiliza bibliotecas e módulos de código aberto de terceiros, cada um regido por
+sua respectiva licença original. Consulte a lista completa de atribuições e licenças em
+THIRD_PARTY_LICENSES.md.
+
+5. ISENÇÃO DE GARANTIAS E LIMITAÇÃO DE RESPONSABILIDADE
+O SOFTWARE É FORNECIDO "NO ESTADO EM QUE SE ENCONTRA" ("AS IS"), SEM GARANTIAS DE
+QUALQUER NATUREZA, EXPRESSAS OU IMPLÍCITAS, INCLUINDO, SEM LIMITAÇÃO, GARANTIAS DE
+COMERCIALIZAÇÃO, ADEQUAÇÃO A UM PROPÓSITO ESPECÍFICO OU NÃO VIOLAÇÃO. EM NENHUMA
+HIPÓTESE O AUTOR SERÁ RESPONSÁVEL POR QUAISQUER DANOS DIRETOS, INDIRETOS, INCIDENTAIS,
+ESPECIAIS OU CONSEQUENTES DECORRENTES DO USO OU DA IMPOSSIBILIDADE DE USO DO SOFTWARE.
+
+6. CONTATO
+Dúvidas ou solicitações relacionadas a esta licença: vxncius@gmail.com
+Site oficial: https://vxncius.com/kino
